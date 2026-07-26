@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Responsive Weather Intelligence web application powered by Open-Meteo APIs, providing real-time conditions, 7-day forecasts, Chart.js weather analytics, and activity recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
